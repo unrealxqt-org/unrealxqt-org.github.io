@@ -3,21 +3,200 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Circuit Breaker – Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Circuit Breaker, a mobile idle game for Android and iOS.">
+  <meta name="theme-color" content="#111827">
+  <title>Privacy Policy | Circuit Breaker</title>
   <style>
+    :root {
+      color-scheme: light;
+      --background: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      max-width: 760px;
-      margin: 60px auto;
-      padding: 0 24px;
-      font-family: system-ui, sans-serif;
-      line-height: 1.7;
-      color: #222;
+      margin: 0;
+      padding: 48px 20px;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 56px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.3;
+      letter-spacing: -0.04em;
+    }
+
+    h2 {
+      margin-top: 36px;
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+      line-height: 1.4;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 12px 0;
+    }
+
+    ul {
+      padding-left: 24px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .metadata {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .intro {
+      margin: 28px 0;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 10px;
+      }
+
+      main {
+        padding: 28px 22px;
+        border-radius: 12px;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
     }
   </style>
 </head>
 <body>
-  <h1>Circuit Breaker Privacy Policy</h1>
-  <p>Privacy policy coming soon.</p>
+  <main>
+    <h1>Privacy Policy for Circuit Breaker</h1>
+
+    <div class="metadata">
+      <p><strong>Effective date:</strong> [DATE YOU PUBLISH THIS POLICY]</p>
+      <p><strong>Last updated:</strong> [DATE YOU PUBLISH THIS POLICY]</p>
+    </div>
+
+    <div class="intro">
+      Circuit Breaker is a mobile idle game for Android and iOS. This policy explains what information the app stores or sends, why it is used, and the choices available to you.
+    </div>
+
+    <h2>Who operates the app</h2>
+    <p>Circuit Breaker is operated by <strong>[YOUR NAME OR BUSINESS NAME]</strong> (“we,” “us,” or “our”).</p>
+    <p>Privacy questions or requests: <strong>[PRIVACY CONTACT EMAIL]</strong></p>
+    <p>Postal address, if required for your location: <strong>[BUSINESS OR POSTAL ADDRESS, OR REMOVE IF NOT APPLICABLE]</strong></p>
+
+    <h2>Information stored on your device</h2>
+    <p>The app does not require you to create an account. Game progress, settings, and clock-check information are stored locally on your device. We do not receive your complete save file through normal gameplay analytics.</p>
+    <p>If you create a backup, the app generates a text backup code on your device. You choose whether to share or save that code and where to send it. If you restore a code, the game reads it on your device. Do not include a backup code in a feedback report unless you want to share your game save.</p>
+    <p>Notification preferences are stored on your device. If you enable notifications, the app schedules local notifications on the device; notification scheduling does not send your game state to us.</p>
+
+    <h2>Gameplay analytics</h2>
+    <p>If analytics is enabled in the version you use, the app sends selected gameplay and app-usage events to PostHog so we can understand progression, balance, and stability during testing. The app uses an anonymous, randomly generated installation identifier rather than requiring your name, email address, or an account. The identifier is stored on the device and reused so events from the same installation can be grouped together. It is not designed to identify you directly.</p>
+    <p>Events may include app initialization, sessions and foreground/background transitions, tutorial completion or skip, game era and progression, component purchases and upgrades, research, reboots, offline progress, production-rate samples, notification permission/scheduling results, backup and restore outcomes, feedback-share actions, and selected diagnostic failures. Event properties can include app and save format versions, platform and OS API level, game progression values, component or upgrade identifiers, elapsed time, and event-specific counts or amounts.</p>
+    <p>The app does not enable touch or screen autocapture. Analytics is sent to the PostHog project configured for the app. Events are queued on the device and may be transmitted when connectivity is available. If the PostHog project key is not configured in a build, this analytics collection is disabled in that build.</p>
+    <p>PostHog processes event data on our behalf under its own privacy terms. The configured host may be in the United States (<code>us.i.posthog.com</code>) or the European Union (<code>eu.i.posthog.com</code>); the host used depends on the app build. PostHog may process network information such as an IP address when the app sends an event. See <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">PostHog's privacy information</a>.</p>
+
+    <h2>Crash reports and diagnostics</h2>
+    <p>Android builds may use Firebase Crashlytics to report crashes, unhandled JavaScript errors, and selected nonfatal errors. Reports can include error messages and stack traces, app version, device model, Android version, and app-specific diagnostic context such as the last successful game action, game era, and game save format version. Crashlytics log messages are attached as context to a crash or recorded error; they are not sent as a continuous stream of every action or console message.</p>
+    <p>Crash reports are used to find and fix software defects. Firebase processes these reports for us under Google's privacy terms. Reports may be sent after the app is reopened and has network access. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase's privacy information</a>.</p>
+    <p>Crash reporting is only available in native builds that include Firebase configuration. It is not available in Expo Go. Whether it is active can vary by app build.</p>
+
+    <h2>Feedback shared by you</h2>
+    <p>The Stats screen has a <strong>Send testing feedback</strong> option. It opens your device's share sheet and prepares a report containing prompts for your comments plus diagnostic details: the anonymous installation identifier, app version, save format version, current era, reboot count, elapsed play time, and last game action. The app does not automatically send the report. You choose an app or person to share it with, and that recipient handles it under their own privacy terms. You can edit the report before sharing.</p>
+
+    <h2>Optional network time check</h2>
+    <p>Some builds may be configured to contact an HTTPS time-check service to detect changes to the device clock that could affect offline progress. If configured, the app makes a time request when it resumes and reads the response's date header. The service receives the request and may receive the device's IP address, request time, and standard connection information. We do not intentionally send your name, email, or game save to this service.</p>
+    <p>The time-check service and URL can differ by build. If no service is configured, no time-check request is made. The app's Settings screen indicates whether network time is configured and currently verified. The service operator's own privacy and retention practices apply to its server logs.</p>
+
+    <h2>How we use information</h2>
+    <p>We use analytics to evaluate game progression and balance, diagnostics to identify and fix crashes and errors, and information you choose to send in feedback to understand and address your report. We do not use this information in the app for advertising, and the current app has no advertisements or in-app purchases.</p>
+
+    <h2>Sharing and service providers</h2>
+    <p>We do not sell personal information. Information described in this policy may be processed by the providers required to operate the services enabled in a particular build:</p>
+    <ul>
+      <li><strong>PostHog</strong> for configured product analytics.</li>
+      <li><strong>Google Firebase Crashlytics</strong> for configured crash and error reporting.</li>
+      <li><strong>The time-check service operator</strong>, if a build is configured to use one.</li>
+      <li><strong>Your chosen share-sheet recipient or app</strong> when you share feedback or a backup.</li>
+      <li><strong>Google Play</strong> for app distribution and its own store functions.</li>
+    </ul>
+    <p>These providers may process information on servers in the countries where they or their service providers operate. Their own privacy policies apply to their processing.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Game progress and settings remain on your device until you clear the app's storage or uninstall the app. Deleting the app does not delete a backup code you saved or shared outside the app.</p>
+    <p>Analytics and crash-report retention is governed by the settings and retention practices of the PostHog and Firebase projects used for the build. We use these services for testing and product improvement and retain reports only as needed for those purposes, subject to provider controls and applicable law. Contact us to ask about information associated with your installation identifier; we may need that identifier from the feedback report to locate relevant records.</p>
+    <p>Time-check server logs, if any, are controlled by the operator of that service. Shared feedback is retained by the recipient you choose.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>You can use the game without creating an account.</li>
+      <li>You can choose not to enable local notifications.</li>
+      <li>You can choose not to use the feedback or backup share options, and you can edit anything before sharing it.</li>
+      <li>You can clear app storage or uninstall the app to remove local game data and its installation identifier from that device.</li>
+      <li>You can contact us using the address above with privacy questions or requests. Some service-side records may need to be deleted through the relevant provider or may be retained where required by law.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us personal information, contact us so we can review and take appropriate steps.</p>
+
+    <h2>Security</h2>
+    <p>We use third-party providers for analytics and crash reporting where enabled. No method of storage or transmission is completely secure. Avoid sharing information in feedback or backup codes that you do not want the recipient to receive.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy when the app or its data practices change. We will update the effective and last-updated dates at the top. Material changes will be reflected in the policy available at the public URL used for the app.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or requests, contact <strong>[PRIVACY CONTACT EMAIL]</strong>.</p>
+
+    <footer>
+      &copy; 2026 Circuit Breaker. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
